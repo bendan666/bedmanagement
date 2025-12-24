@@ -1,0 +1,81 @@
+/* 整个侧边栏容器 */
+.sidebar-container {
+  width: 220px !important;
+  max-width: 220px !important;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, #6aaff5fb 0%, #a8d2f9 100%);
+  color: #fff;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.15);
+}
+
+/* 顶部标题 */
+.sidebar-header {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* 菜单 */
+.sidebar-menu {
+  background: transparent !important;
+  color: #fff !important;
+  margin-top: 10px;
+}
+
+/* 选中高亮 */
+.sidebar-menu .ant-menu-item-selected {
+  background-color: rgba(255, 255, 255, 0.25) !important;
+  border-radius: 8px;
+}
+
+/* 悬停高亮 */
+.sidebar-menu .ant-menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  border-radius: 8px;
+}
+
+/* 图标颜色 */
+.sidebar-menu .ant-menu-item-icon {
+  color: #fff !important;
+}
+
+/* ✅ 让图标区宽度固定，使文字自动对齐 */
+.sidebar-menu .ant-menu-item .ant-menu-item-icon {
+  width: 24px; /* 图标区域固定宽度 */
+  display: inline-flex;
+  justify-content: center; /* 居中对齐图标 */
+  align-items: center;
+  margin-right: 12px; /* 控制图标和文字间距 */
+}
+
+/* ✅ 确保文字垂直居中且对齐 */
+.sidebar-menu .ant-menu-title-content {
+  color: #fff;
+  display: inline-block;
+  vertical-align: middle;
+}
+.sidebar-footer {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 15px;
+}
+.sidebar-footer b {
+  color: #40a9ff;
+}

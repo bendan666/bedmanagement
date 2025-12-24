@@ -1,0 +1,157 @@
+/* ---------- 容器与标题 ---------- */
+.bed-management-container {
+  padding: 20px;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #001529;
+  font-weight: 600;
+}
+
+/* ---------- 筛选区域 ---------- */
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 10px 12px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ant-select {
+  min-width: 80px;
+}
+
+/* ---------- 卡片 ---------- */
+.bed-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 0;
+}
+
+.bed-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.bed-card .ant-card-head {
+  background-color: #fafafa;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.bed-card .ant-card-body {
+  padding: 12px 16px;
+  background-color: #fff;
+}
+
+.bed-card.empty {
+  background-color: #e6fffb;
+}
+
+.bed-card.occupied {
+  background-color: #fff1f0;
+}
+
+.bed-card.repair {
+  background-color: #fff7e6;
+}
+
+.bed-card.clean {
+  background-color: #f0f5ff;
+}
+
+/* ---------- 状态条 ---------- */
+.status-text {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 12px;
+  color: #fff !important;
+}
+
+.status-text.empty {
+  background-color: #52c41a; /* 绿色 */
+}
+.status-text.occupied {
+  background-color: #f5222d; /* 红色 */
+}
+.status-text.repair {
+  background-color: #fa8c16; /* 橙色 */
+}
+.status-text.clean {
+  background-color: #2f54eb; /* 蓝色 */
+}
+
+/* ---------- 标签样式 ---------- */
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tags-container span {
+  background-color: #f0f5ff;
+  color: #2f54eb;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+/* ---------- 卡片内容美化 ---------- */
+.bed-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+/* ---------- 修改状态按钮 ---------- */
+.bed-card .ant-btn-primary {
+  background-color: #1890ff;
+  border-color: #1890ff;
+  font-size: 12px;
+  padding: 0 8px;
+}
+
+.bed-card .ant-btn-primary:hover {
+  background-color: #40a9ff;
+  border-color: #40a9ff;
+}
+
+/* ---------- 模态框内部 Select ---------- */
+.ant-modal .ant-select {
+  width: 100%;
+}
+
+/* ---------- 响应式布局 ---------- */
+@media (max-width: 768px) {
+  .filter-container {
+    gap: 8px;
+  }
+  .ant-select {
+    min-width: 70px;
+  }
+}
+
+@media (max-width: 576px) {
+  .filter-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .bed-card {
+    margin-bottom: 12px;
+  }
+}

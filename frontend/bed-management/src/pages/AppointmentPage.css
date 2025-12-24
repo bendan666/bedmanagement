@@ -1,0 +1,276 @@
+.appointment-container {
+  padding: 24px;
+  height: 100vh;
+  background-color: #ffffff25;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.appointment-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hospital-select {
+  width: 300px;
+  display: block;
+  margin: 0 auto 24px auto;
+}
+
+.department-card {
+  border-radius: 10px;
+  transition: all 0.25s ease-in-out;
+}
+
+.department-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.department-card.active {
+  border: 2px solid #1890ff;
+}
+
+.doctor-section {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.doctor-section h3 {
+  margin-top: 10px !important;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.doctor-card {
+  border-radius: 10px;
+  transition: all 0.25s ease-in-out;
+}
+
+.doctor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.doctor-name {
+  font-weight: 600;
+  font-size: 20px;
+  color: #333;
+}
+
+.doctor-position {
+  font-size: 14px;
+  color: #181717;
+  background-color: #f3f3f3;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+/* ✅ 保留“擅长领域”样式 */
+.doctor-skill {
+  display: inline-block;
+  max-height: 60px; /* 超出部分可滚动 */
+  overflow-y: auto;
+  white-space: pre-wrap; /* 支持换行 */
+  word-wrap: break-word;
+  vertical-align: top;
+  border-radius: 4px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* 滚动条美化（可选） */
+.doctor-skill::-webkit-scrollbar {
+  width: 4px;
+}
+.doctor-skill::-webkit-scrollbar-thumb {
+  background-color: #c1c1c1;
+  border-radius: 2px;
+}
+.doctor-skill::-webkit-scrollbar-thumb:hover {
+  background-color: #999;
+}
+
+.empty-hint {
+  text-align: center;
+  color: #999;
+  font-size: 16px;
+  padding: 40px 0;
+}
+
+.loading-area {
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* ---------------- 排班卡片 ---------------- */
+/* 横向滚动容器 */
+.schedule-scroll-container {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-behavior: smooth;
+}
+
+/* 滚动条美化 */
+.schedule-scroll-container::-webkit-scrollbar {
+  height: 6px;
+}
+.schedule-scroll-container::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+}
+
+/* 单个日期卡片样式 */
+.day-schedule-card {
+  flex: 0 0 280px; /* 每张卡片固定宽度 */
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.day-schedule-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 每天内部纵向排列 slot */
+.day-slot-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* 单条预约行 */
+.slot-row {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 1px dashed #eee;
+  padding: 6px 0;
+  gap: 5px;
+  box-sizing: border-box;
+}
+
+/* 时间信息 */
+.slot-info {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+  width: 90%;
+}
+.fee {
+  font-size: 24px;
+}
+.down {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.slot-time {
+  font-weight: 500;
+  min-width: 110px;
+}
+
+/* 状态小圆点 */
+.circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.circle.green {
+  background-color: #52c41a;
+}
+.circle.gray {
+  background-color: #ccc;
+}
+
+.slot-text {
+  font-size: 13px;
+  color: #666;
+}
+
+.slot-row button {
+  font-size: 12px;
+  padding: 2px 10px;
+  width: 90%;
+}
+
+/* 我的预约卡片整体样式 */
+.appointment-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background-color: #ffffff;
+  width: 340px;
+}
+
+.appointment-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.appointment-card p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+/* 状态标签样式 */
+.status-tag {
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 8px;
+}
+
+.status-scheduled {
+  color: #1677ff;
+  background-color: #e6f4ff;
+}
+
+.status-completed {
+  color: #389e0d;
+  background-color: #f6ffed;
+}
+
+.status-cancelled {
+  color: #cf1322;
+  background-color: #fff1f0;
+}
+
+.staus-hospitalized {
+  color: #1fb6caff;
+  background-color: #c6f5fc;
+}
+.payment-tag {
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 8px;
+}
+
+.payment-paid {
+  color: #389e0d;
+  background-color: #f6ffed;
+}
+
+.payment-unpaid {
+  color: #d48806;
+  background-color: #fffbe6;
+}

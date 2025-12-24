@@ -1,0 +1,77 @@
+.payment-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.payment-card {
+  width: 700px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.payment-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+
+/* 卡片样式 */
+.card-visual {
+  background: linear-gradient(180deg, #79b1e6 0%, #67abf0fb 100%);
+  border-radius: 16px;
+  color: white;
+  padding: 24px;
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.15);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.card-visual:hover {
+  transform: translateY(-5px);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.card-type {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.card-balance {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 20px;
+  letter-spacing: 1px;
+}
+
+.card-details {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.no-card {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.no-card p {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}

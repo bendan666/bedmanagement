@@ -1,0 +1,114 @@
+.profile-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background: #f7f8fa;
+  min-height: 100vh;
+}
+
+.profile-card {
+  width: 600px;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.section {
+  margin-bottom: 30px;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.basic-section {
+  background-color: #e6ffed;
+  border: 1px solid #b7eb8f;
+}
+
+.important-section {
+  background-color: #fff7e6;
+  border: 1px solid #ffd591;
+}
+
+.info-row {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-row b {
+  width: 120px;
+  color: #333;
+}
+
+.gray {
+  color: #999;
+}
+
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+.ant-card-head-title {
+  font-size: 22px !important;
+  font-weight: 600 !important;
+}
+
+h3 {
+  margin-bottom: 5px;
+}
+
+.profile-loading {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.sign {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #40a9ff;
+  font-size: 18px;
+}
+.info-row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.info-row b {
+  width: 100px;
+  flex-shrink: 0;
+  color: #333;
+}
+
+/* ✅ 滚动内容样式 */
+.skill-content {
+  max-height: 100px; /* 控制显示区域高度 */
+  overflow-y: auto; /* 超出后垂直滚动 */
+  white-space: pre-wrap; /* 保留换行 */
+  word-wrap: break-word; /* 自动换行 */
+  border-radius: 6px;
+  padding: 6px 10px;
+  flex: 1; /* 占满剩余宽度 */
+  line-height: 1.6;
+}
+
+/* 可选：美化滚动条（仅 WebKit 浏览器） */
+.skill-content::-webkit-scrollbar {
+  width: 6px;
+}
+.skill-content::-webkit-scrollbar-thumb {
+  background-color: #bfbfbf;
+  border-radius: 3px;
+}
+.skill-content::-webkit-scrollbar-thumb:hover {
+  background-color: #999;
+}
+
+.sinal {
+  font-size: 12px;
+  color: #60b5fa;
+}
